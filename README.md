@@ -2,7 +2,7 @@
 
 Este proyecto es una **simulación de una tienda online genérica**, desarrollada en **Python**. Aunque actualmente su interfaz está hecha con **Tkinter**, el enfoque principal está en la **lógica de la tienda**, incluyendo la gestión de departamentos y productos.  
 
-En futuras actualizaciones, se podría integrar una interfaz gráfica más avanzada utilizando otras tecnologías, e incluso se puede agregar una base de datos a está.
+En futuras actualizaciones, se podría integrar una interfaz gráfica más avanzada utilizando otras tecnologías, e incluso se puede agregar una base de datos a esté proyecto.
 
 ## Funcionalidades principales
 
